@@ -109,13 +109,7 @@ public class DoublyLinkedList<T> implements LinkedList<T>{
 	@Override
 	public void deleteNode(Node node) {
 		
-//		System.out.println("-2");
-//		current = head;
-//		if(current == null || node == null)
-//		{
-//			System.out.println("List or Node is null");
-//			return;
-//		}
+		
 		
 		if(head == node) {
 		    head = head.next;
